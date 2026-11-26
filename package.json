@@ -1,0 +1,12 @@
+{
+  "name": "lemonmodz-fs20-mp-server",
+  "version": "1.0.0",
+  "description": "Servidor de salas (matchmaking) + relay WSS para o multiplayer do LemonModz FS20",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
